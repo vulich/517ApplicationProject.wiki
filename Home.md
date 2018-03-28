@@ -24,21 +24,21 @@ For this milestone, I fit the wine data with a Gaussian process using four diffe
 ![Matern 2.5 Prior](https://raw.githubusercontent.com/vulich/517ApplicationProject/master/milestone_2/Plots/Prior4.png)
 To choose between these kernels I used 10-fold cross validation. For the error measure, I used the negative log predictive density, since it takes into account both the predicted mean and standard deviation, which gives us a better measure of error than something that only looks at predicted mean. The results of the kernel comparison were:
 
-RBF Kernel
-10-Fold CV Mean NLPD: 1.1020272820977661
-10-Fold CV Standard Deviation NLPD: 0.11405170688874963
+RBF Kernel  
+10-Fold CV Mean NLPD: 1.1020272820977661  
+10-Fold CV Standard Deviation NLPD: 0.11405170688874963  
 
-Matern Kernel nu=0.5
-10-Fold CV Mean NLPD: 1.092544373073559
-10-Fold CV Standard Deviation NLPD: 0.10300318844973788
+Matern Kernel nu=0.5  
+10-Fold CV Mean NLPD: 1.092544373073559  
+10-Fold CV Standard Deviation NLPD: 0.10300318844973788  
 
-Matern Kernel nu=1.5
-10-Fold CV Mean NLPD: 1.098842201008224
-10-Fold CV Standard Deviation NLPD: 0.1077398469728382
+Matern Kernel nu=1.5  
+10-Fold CV Mean NLPD: 1.098842201008224  
+10-Fold CV Standard Deviation NLPD: 0.1077398469728382  
 
-Matern Kernel nu=2.5
-10-Fold CV Mean NLPD: 1.101355644167883
-10-Fold CV Standard Deviation NLPD: 0.11115255089976277
+Matern Kernel nu=2.5  
+10-Fold CV Mean NLPD: 1.101355644167883  
+10-Fold CV Standard Deviation NLPD: 0.11115255089976277  
 
 #### Citations
 P. Cortez, A. Cerdeira, F. Almeida, T. Matos and J. Reis. 
