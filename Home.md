@@ -28,17 +28,19 @@ RBF Kernel
 10-Fold CV Mean NLPD: 1.1020272820977661  
 10-Fold CV Standard Deviation NLPD: 0.11405170688874963  
 
-Matern Kernel nu=0.5  
+Matern Kernel 𝜈=0.5  
 10-Fold CV Mean NLPD: 1.092544373073559  
 10-Fold CV Standard Deviation NLPD: 0.10300318844973788  
 
-Matern Kernel nu=1.5  
+Matern Kernel 𝜈=1.5  
 10-Fold CV Mean NLPD: 1.098842201008224  
 10-Fold CV Standard Deviation NLPD: 0.1077398469728382  
 
-Matern Kernel nu=2.5  
+Matern Kernel 𝜈=2.5  
 10-Fold CV Mean NLPD: 1.101355644167883  
 10-Fold CV Standard Deviation NLPD: 0.11115255089976277  
+
+Of the four kernels tested, the Matern kernel with 𝜈=0.5 was the best, with both the lowest cross-validation mean and smallest cross validation standard deviation. The fact that a non-differentiable function was the best fit for our data suggests that the target function is most likely fairly complicated and not smooth.
 
 #### Citations
 P. Cortez, A. Cerdeira, F. Almeida, T. Matos and J. Reis. 
