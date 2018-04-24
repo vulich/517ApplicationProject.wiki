@@ -43,6 +43,14 @@ Matern Kernel 𝜈=2.5
 
 Of the four kernels tested, the Matern kernel with 𝜈=0.5 was the best, with both the lowest cross-validation mean and smallest cross validation standard deviation. The fact that a non-differentiable function was the best fit for our data suggests that the target function is most likely fairly complicated and not smooth.
 
+# Milestone 3
+
+For this milestone I used Principal Component Analysis (PCA) and kernel PCA to reduce the dimensionality of the dataset before fitting it using the transformed data to fit a ridge regression model as in Milestone 1. For Kernel PCA, I used the RBF kernel. I tried using between 1 and all 11 components of the original data and used various kernel widths for the kernel PCA. I used 10-Fold cross validation error to select the best model of those tried. 
+
+![CV error plot](https://raw.githubusercontent.com/vulich/517ApplicationProject/master/milestone_3/Plots/CVerrors.png)
+
+As can be seen in the above figure, the ridge regression on the non-transformed data performed the best out of all the models, with kernel PCA performing strictly worse than any of the other methods. This would indicate that all the dimensions of the data are important, and projecting the data into a smaller dimensional space will lead to worse results. It also suggests that the unlabeled data doesn't have any sort of nonlinear structure that can be exploited to make regression easier.
+
 #### Citations
 P. Cortez, A. Cerdeira, F. Almeida, T. Matos and J. Reis. 
 Modeling wine preferences by data mining from physicochemical properties. In Decision Support Systems, Elsevier, 47(4):547-553, 2009.
